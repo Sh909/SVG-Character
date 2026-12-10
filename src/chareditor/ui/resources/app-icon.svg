@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Liquid-glass icon: a white running pictogram (sign style) with a spine, a neck bone and limb bones, as
+       glass over a vivid tile. Generated with skia-pathops (the body is the union of the limb strokes).
+       QtSvg has no blur or masks: shadows are stacked translucent copies. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#5BD6FF"/>
+      <stop offset="0.5" stop-color="#4F7CFF"/>
+      <stop offset="1" stop-color="#7B4DFF"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="0.82" cy="0.86" r="0.55">
+      <stop offset="0" stop-color="#FF6FD8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF6FD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0.15" cy="0.12" r="0.55">
+      <stop offset="0" stop-color="#9FF3FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#9FF3FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="0.75" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.6" stop-color="#F7F9FF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#E4E8FF" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#DCE3FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#A5B4FC" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="faceLight" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#FED7AA"/>
+    </linearGradient>
+    <linearGradient id="faceDark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.5" cy="0.5" r="0.5" fx="0.35" fy="0.3">
+      <stop offset="0" stop-color="#FFF7ED"/>
+      <stop offset="0.45" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft shadow under the tile -->
+  <rect x="24" y="30" width="208" height="208" rx="48" fill="#1E1B4B" fill-opacity="0.06"/>
+  <rect x="25" y="28" width="206" height="206" rx="47" fill="#1E1B4B" fill-opacity="0.08"/>
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="#1E1B4B" fill-opacity="0.12"/>
+
+  <!-- Tile: vivid gradient with coloured light pooling in two corners -->
+  <rect x="26" y="24" width="204" height="204" rx="46" fill="url(#tile)"/>
+  <rect x="26" y="24" width="204" height="204" rx="46" fill="url(#glowCyan)"/>
+  <rect x="26" y="24" width="204" height="204" rx="46" fill="url(#glowPink)"/>
+  <!-- Glass sheen over the top half and a specular rim (lit top-left and bottom-right) -->
+  <path d="M26 112 L26 70 C26 44.6 46.6 24 72 24 L184 24 C209.4 24 230 44.6 230 70 L230 112
+           C190 98 66 98 26 112 Z" fill="url(#sheen)"/>
+  <rect x="27.5" y="25.5" width="201" height="201" rx="44.5" fill="none" stroke="url(#rim)"
+        stroke-width="3"/>
+
+  <!-- Character shadow -->
+  <path transform="translate(3 8)" d="M98.2 133.4 L109.4 112.9 L106.9 113.3 L91.6 133.7 Q89.2 136.8 85.3 137.4 Q81.4 138.0 78.3 135.6 Q75.2 133.2 74.6 129.3 Q74.0 125.4 76.4 122.3 L92.5 100.9 Q92.9 99.5 93.9 98.2 Q96.3 94.8 100.4 94.1 L121.5 90.6 L122.2 89.4 Q123.9 86.2 126.7 84.0 Q129.5 81.7 132.9 80.7 Q136.4 79.7 139.9 80.1 Q143.5 80.5 146.6 82.2 Q149.8 83.9 152.0 86.7 Q154.3 89.5 155.3 92.9 Q156.1 95.8 156.0 98.8 L168.0 107.6 L187.9 90.7 Q190.9 88.2 194.8 88.5 Q198.7 88.9 201.3 91.9 Q203.8 94.9 203.5 98.8 Q203.1 102.7 200.1 105.3 L176.5 125.2 Q176.3 125.6 176.1 125.9 Q173.6 129.3 169.5 129.9 Q165.4 130.5 162.1 128.1 L147.8 117.6 L135.8 139.7 L160.0 153.0 Q164.6 155.5 166.0 160.5 Q167.4 165.5 165.0 170.0 Q164.2 171.4 163.2 172.5 L154.7 206.7 Q153.6 211.1 149.7 213.4 Q145.8 215.8 141.3 214.7 Q136.9 213.6 134.6 209.7 Q132.2 205.8 133.3 201.3 L140.9 171.1 L120.1 159.6 L109.5 184.9 Q107.5 189.6 102.7 191.6 Q97.9 193.5 93.1 191.5 Q91.9 191.0 90.9 190.3 L58.8 186.9 Q54.3 186.5 51.5 182.9 Q48.6 179.4 49.1 174.8 Q49.5 170.3 53.1 167.5 Q56.6 164.6 61.2 165.1 L89.5 168.0 L97.5 149.1 Q97.0 148.1 96.7 147.1 Q95.7 143.6 96.1 140.1 Q96.5 136.5 98.2 133.4 Z M183.0 59.0 C183.0 70.0 174.0 79.0 163.0 79.0 C152.0 79.0 143.0 70.0 143.0 59.0 C143.0 48.0 152.0 39.0 163.0 39.0 C174.0 39.0 183.0 48.0 183.0 59.0 Z" fill="#1E1B4B" fill-opacity="0.12"/>
+  <path transform="translate(2 5)" d="M98.2 133.4 L109.4 112.9 L106.9 113.3 L91.6 133.7 Q89.2 136.8 85.3 137.4 Q81.4 138.0 78.3 135.6 Q75.2 133.2 74.6 129.3 Q74.0 125.4 76.4 122.3 L92.5 100.9 Q92.9 99.5 93.9 98.2 Q96.3 94.8 100.4 94.1 L121.5 90.6 L122.2 89.4 Q123.9 86.2 126.7 84.0 Q129.5 81.7 132.9 80.7 Q136.4 79.7 139.9 80.1 Q143.5 80.5 146.6 82.2 Q149.8 83.9 152.0 86.7 Q154.3 89.5 155.3 92.9 Q156.1 95.8 156.0 98.8 L168.0 107.6 L187.9 90.7 Q190.9 88.2 194.8 88.5 Q198.7 88.9 201.3 91.9 Q203.8 94.9 203.5 98.8 Q203.1 102.7 200.1 105.3 L176.5 125.2 Q176.3 125.6 176.1 125.9 Q173.6 129.3 169.5 129.9 Q165.4 130.5 162.1 128.1 L147.8 117.6 L135.8 139.7 L160.0 153.0 Q164.6 155.5 166.0 160.5 Q167.4 165.5 165.0 170.0 Q164.2 171.4 163.2 172.5 L154.7 206.7 Q153.6 211.1 149.7 213.4 Q145.8 215.8 141.3 214.7 Q136.9 213.6 134.6 209.7 Q132.2 205.8 133.3 201.3 L140.9 171.1 L120.1 159.6 L109.5 184.9 Q107.5 189.6 102.7 191.6 Q97.9 193.5 93.1 191.5 Q91.9 191.0 90.9 190.3 L58.8 186.9 Q54.3 186.5 51.5 182.9 Q48.6 179.4 49.1 174.8 Q49.5 170.3 53.1 167.5 Q56.6 164.6 61.2 165.1 L89.5 168.0 L97.5 149.1 Q97.0 148.1 96.7 147.1 Q95.7 143.6 96.1 140.1 Q96.5 136.5 98.2 133.4 Z M183.0 59.0 C183.0 70.0 174.0 79.0 163.0 79.0 C152.0 79.0 143.0 70.0 143.0 59.0 C143.0 48.0 152.0 39.0 163.0 39.0 C174.0 39.0 183.0 48.0 183.0 59.0 Z" fill="#1E1B4B" fill-opacity="0.16"/>
+  <!-- Character: white glass pictogram, lit top-left -->
+  <path d="M98.2 133.4 L109.4 112.9 L106.9 113.3 L91.6 133.7 Q89.2 136.8 85.3 137.4 Q81.4 138.0 78.3 135.6 Q75.2 133.2 74.6 129.3 Q74.0 125.4 76.4 122.3 L92.5 100.9 Q92.9 99.5 93.9 98.2 Q96.3 94.8 100.4 94.1 L121.5 90.6 L122.2 89.4 Q123.9 86.2 126.7 84.0 Q129.5 81.7 132.9 80.7 Q136.4 79.7 139.9 80.1 Q143.5 80.5 146.6 82.2 Q149.8 83.9 152.0 86.7 Q154.3 89.5 155.3 92.9 Q156.1 95.8 156.0 98.8 L168.0 107.6 L187.9 90.7 Q190.9 88.2 194.8 88.5 Q198.7 88.9 201.3 91.9 Q203.8 94.9 203.5 98.8 Q203.1 102.7 200.1 105.3 L176.5 125.2 Q176.3 125.6 176.1 125.9 Q173.6 129.3 169.5 129.9 Q165.4 130.5 162.1 128.1 L147.8 117.6 L135.8 139.7 L160.0 153.0 Q164.6 155.5 166.0 160.5 Q167.4 165.5 165.0 170.0 Q164.2 171.4 163.2 172.5 L154.7 206.7 Q153.6 211.1 149.7 213.4 Q145.8 215.8 141.3 214.7 Q136.9 213.6 134.6 209.7 Q132.2 205.8 133.3 201.3 L140.9 171.1 L120.1 159.6 L109.5 184.9 Q107.5 189.6 102.7 191.6 Q97.9 193.5 93.1 191.5 Q91.9 191.0 90.9 190.3 L58.8 186.9 Q54.3 186.5 51.5 182.9 Q48.6 179.4 49.1 174.8 Q49.5 170.3 53.1 167.5 Q56.6 164.6 61.2 165.1 L89.5 168.0 L97.5 149.1 Q97.0 148.1 96.7 147.1 Q95.7 143.6 96.1 140.1 Q96.5 136.5 98.2 133.4 Z M183.0 59.0 C183.0 70.0 174.0 79.0 163.0 79.0 C152.0 79.0 143.0 70.0 143.0 59.0 C143.0 48.0 152.0 39.0 163.0 39.0 C174.0 39.0 183.0 48.0 183.0 59.0 Z" fill="url(#glass)"/>
+  <path d="M98.2 133.4 L109.4 112.9 L106.9 113.3 L91.6 133.7 Q89.2 136.8 85.3 137.4 Q81.4 138.0 78.3 135.6 Q75.2 133.2 74.6 129.3 Q74.0 125.4 76.4 122.3 L92.5 100.9 Q92.9 99.5 93.9 98.2 Q96.3 94.8 100.4 94.1 L121.5 90.6 L122.2 89.4 Q123.9 86.2 126.7 84.0 Q129.5 81.7 132.9 80.7 Q136.4 79.7 139.9 80.1 Q143.5 80.5 146.6 82.2 Q149.8 83.9 152.0 86.7 Q154.3 89.5 155.3 92.9 Q156.1 95.8 156.0 98.8 L168.0 107.6 L187.9 90.7 Q190.9 88.2 194.8 88.5 Q198.7 88.9 201.3 91.9 Q203.8 94.9 203.5 98.8 Q203.1 102.7 200.1 105.3 L176.5 125.2 Q176.3 125.6 176.1 125.9 Q173.6 129.3 169.5 129.9 Q165.4 130.5 162.1 128.1 L147.8 117.6 L135.8 139.7 L160.0 153.0 Q164.6 155.5 166.0 160.5 Q167.4 165.5 165.0 170.0 Q164.2 171.4 163.2 172.5 L154.7 206.7 Q153.6 211.1 149.7 213.4 Q145.8 215.8 141.3 214.7 Q136.9 213.6 134.6 209.7 Q132.2 205.8 133.3 201.3 L140.9 171.1 L120.1 159.6 L109.5 184.9 Q107.5 189.6 102.7 191.6 Q97.9 193.5 93.1 191.5 Q91.9 191.0 90.9 190.3 L58.8 186.9 Q54.3 186.5 51.5 182.9 Q48.6 179.4 49.1 174.8 Q49.5 170.3 53.1 167.5 Q56.6 164.6 61.2 165.1 L89.5 168.0 L97.5 149.1 Q97.0 148.1 96.7 147.1 Q95.7 143.6 96.1 140.1 Q96.5 136.5 98.2 133.4 Z M183.0 59.0 C183.0 70.0 174.0 79.0 163.0 79.0 C152.0 79.0 143.0 70.0 143.0 59.0 C143.0 48.0 152.0 39.0 163.0 39.0 C174.0 39.0 183.0 48.0 183.0 59.0 Z" fill="none" stroke="url(#glassRim)" stroke-width="2.4"
+        stroke-linejoin="round"/>
+
+  <!-- Bones (Blender-style octahedral: two shaded facets and ball joints) -->
+  <path d="M114.0 142.0 L124.9 136.6 L138.0 98.0 Z" fill="url(#faceLight)"/>
+  <path d="M114.0 142.0 L112.7 129.8 L138.0 98.0 Z" fill="url(#faceDark)"/>
+  <path d="M114.0 142.0 L124.9 136.6 L138.0 98.0 L112.7 129.8 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="138.0" cy="98.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="114.0" cy="142.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M138.0 98.0 L148.9 94.0 L163.0 59.0 Z" fill="url(#faceLight)"/>
+  <path d="M138.0 98.0 L137.1 86.4 L163.0 59.0 Z" fill="url(#faceDark)"/>
+  <path d="M138.0 98.0 L148.9 94.0 L163.0 59.0 L137.1 86.4 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="163.0" cy="59.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="138.0" cy="98.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M138.0 98.0 L129.8 93.4 L102.0 104.0 Z" fill="url(#faceLight)"/>
+  <path d="M138.0 98.0 L131.8 105.0 L102.0 104.0 Z" fill="url(#faceDark)"/>
+  <path d="M138.0 98.0 L129.8 93.4 L102.0 104.0 L131.8 105.0 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="102.0" cy="104.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="138.0" cy="98.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M102.0 104.0 L94.6 105.9 L84.0 128.0 Z" fill="url(#faceLight)"/>
+  <path d="M102.0 104.0 L102.2 111.7 L84.0 128.0 Z" fill="url(#faceDark)"/>
+  <path d="M102.0 104.0 L94.6 105.9 L84.0 128.0 L102.2 111.7 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="84.0" cy="128.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="102.0" cy="104.0" r="3.6" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M138.0 98.0 L140.5 107.2 L168.0 120.0 Z" fill="url(#faceLight)"/>
+  <path d="M138.0 98.0 L147.5 97.6 L168.0 120.0 Z" fill="url(#faceDark)"/>
+  <path d="M138.0 98.0 L140.5 107.2 L168.0 120.0 L147.5 97.6 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="168.0" cy="120.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="138.0" cy="98.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M168.0 120.0 L176.7 119.8 L194.0 98.0 Z" fill="url(#faceLight)"/>
+  <path d="M168.0 120.0 L169.7 111.4 L194.0 98.0 Z" fill="url(#faceDark)"/>
+  <path d="M168.0 120.0 L176.7 119.8 L194.0 98.0 L169.7 111.4 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="194.0" cy="98.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="168.0" cy="120.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M114.0 142.0 L118.6 152.5 L154.0 164.0 Z" fill="url(#faceLight)"/>
+  <path d="M114.0 142.0 L125.4 140.3 L154.0 164.0 Z" fill="url(#faceDark)"/>
+  <path d="M114.0 142.0 L118.6 152.5 L154.0 164.0 L125.4 140.3 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="154.0" cy="164.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="114.0" cy="142.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M154.0 164.0 L145.6 170.4 L144.0 204.0 Z" fill="url(#faceLight)"/>
+  <path d="M154.0 164.0 L158.4 173.6 L144.0 204.0 Z" fill="url(#faceDark)"/>
+  <path d="M154.0 164.0 L145.6 170.4 L144.0 204.0 L158.4 173.6 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="144.0" cy="204.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="154.0" cy="164.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M114.0 142.0 L104.7 147.0 L98.0 180.0 Z" fill="url(#faceLight)"/>
+  <path d="M114.0 142.0 L116.9 152.2 L98.0 180.0 Z" fill="url(#faceDark)"/>
+  <path d="M114.0 142.0 L104.7 147.0 L98.0 180.0 L116.9 152.2 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="98.0" cy="180.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="114.0" cy="142.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+  <path d="M98.0 180.0 L91.0 173.1 L60.0 176.0 Z" fill="url(#faceLight)"/>
+  <path d="M98.0 180.0 L89.8 185.3 L60.0 176.0 Z" fill="url(#faceDark)"/>
+  <path d="M98.0 180.0 L91.0 173.1 L60.0 176.0 L89.8 185.3 Z" fill="none" stroke="#9A3412" stroke-width="1.3" stroke-linejoin="round"/>
+  <circle cx="60.0" cy="176.0" r="2.8" fill="url(#ball)" stroke="#9A3412" stroke-width="1.1"/>
+  <circle cx="98.0" cy="180.0" r="4.2" fill="url(#ball)" stroke="#9A3412" stroke-width="1.2"/>
+</svg>

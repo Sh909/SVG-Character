@@ -1,0 +1,178 @@
+{
+  "format": "chareditor-project",
+  "format_version": 1,
+  "document": {
+    "type": "document",
+    "id": "document",
+    "name": "",
+    "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "visible": true,
+    "locked": false,
+    "width": 256,
+    "height": 256,
+    "background": null,
+    "grid_spacing": 16.0,
+    "children": [
+      {
+        "type": "layer",
+        "id": "layer-body",
+        "name": "Body",
+        "transform": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "visible": true,
+        "locked": false,
+        "children": [
+          {
+            "type": "group",
+            "id": "group-head",
+            "name": "Head",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              128,
+              64
+            ],
+            "visible": true,
+            "locked": false,
+            "children": [
+              {
+                "type": "ellipse",
+                "id": "ellipse-face",
+                "name": "Face",
+                "transform": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "locked": false,
+                "style": {
+                  "fill": "#f2c9a0ff",
+                  "stroke": "#5a3a22ff",
+                  "stroke_width": 2,
+                  "opacity": 1.0
+                },
+                "cx": 0,
+                "cy": 0,
+                "rx": 40,
+                "ry": 44
+              }
+            ]
+          },
+          {
+            "type": "rect",
+            "id": "rect-torso",
+            "name": "Torso",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#4a90d9ff",
+              "stroke": "#000000ff",
+              "stroke_width": 1.0,
+              "opacity": 1.0
+            },
+            "x": 98,
+            "y": 112,
+            "width": 60,
+            "height": 80,
+            "rx": 10,
+            "ry": 10
+          },
+          {
+            "type": "star",
+            "id": "star-badge",
+            "name": "Badge",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#4a90d9ff",
+              "stroke": "#000000ff",
+              "stroke_width": 1.0,
+              "opacity": 1.0
+            },
+            "cx": 128,
+            "cy": 140,
+            "radius": 10,
+            "corners": 5,
+            "inner_ratio": 0.45,
+            "angle": -90.0,
+            "is_star": true
+          },
+          {
+            "type": "polygon",
+            "id": "polygon-shadow",
+            "name": "Shadow",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#00000040",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0
+            },
+            "points": [
+              [
+                90,
+                230
+              ],
+              [
+                166,
+                230
+              ],
+              [
+                150,
+                240
+              ],
+              [
+                106,
+                240
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

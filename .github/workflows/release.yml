@@ -1,0 +1,54 @@
+# Tests and release builds on the three platforms (PyInstaller cannot cross-compile).
+# Runs when a v* tag is pushed or by hand (Actions > Release builds > Run workflow); the builds
+# are attached to the run as artifacts. macOS Intel (x86_64) builds need an Intel Mac.
+name: Release builds
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      UV_PYTHON_PREFERENCE: only-managed
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Qt runtime libraries (Linux)
+        if: runner.os == 'Linux'
+        run: >
+          sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0
+          libfontconfig1 libdbus-1-3 fonts-dejavu-core rsync
+
+      - name: Install
+        run: uv sync
+
+      - name: Lint
+        run: uv run ruff check src tests
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Build (Windows, macOS)
+        if: runner.os != 'Linux'
+        run: uv run python packaging/build.py
+
+      - name: Build (Linux)
+        if: runner.os == 'Linux'
+        run: bash packaging/build-linux-wsl.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CharacterEditor-${{ runner.os }}
+          path: |
+            dist/*.zip
+            dist/*.tar.gz
+          if-no-files-found: error

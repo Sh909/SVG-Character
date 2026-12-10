@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Hand-written test file in the style of an Inkscape document. -->
+<svg
+   width="100mm"
+   height="80mm"
+   viewBox="0 0 100 80"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg">
+  <sodipodi:namedview id="namedview1" pagecolor="#ffffff" inkscape:document-units="mm" />
+  <defs id="defs1">
+    <linearGradient id="skinStops" inkscape:collect="always">
+      <stop style="stop-color:#ffcc99;stop-opacity:1" offset="0" id="stop1" />
+      <stop style="stop-color:#cc8855;stop-opacity:0.5" offset="1" id="stop2" />
+    </linearGradient>
+    <linearGradient xlink:href="#skinStops" id="skinGradient" x1="10" y1="20" x2="40" y2="20"
+       gradientUnits="userSpaceOnUse" />
+    <radialGradient id="eyeGradient" cx="0.5" cy="0.5" r="0.5" fx="0.3" fy="0.3">
+      <stop offset="0%" stop-color="white" />
+      <stop offset="100%" stop-color="rgb(0, 0, 128)" />
+    </radialGradient>
+    <clipPath id="clip1"><rect x="0" y="0" width="10" height="10" /></clipPath>
+    <circle id="dot" cx="0" cy="0" r="1.5" style="fill:black" />
+  </defs>
+  <metadata id="metadata1" />
+  <g inkscape:label="Body" inkscape:groupmode="layer" id="layer1" style="stroke:#333333;stroke-width:0.5">
+    <rect id="torso" inkscape:label="Torso" x="10" y="30" width="30" height="40" rx="3"
+       style="fill:url(#skinGradient)" />
+    <g id="arm" inkscape:label="Arm" transform="translate(42,32) rotate(15)" fill="orange" opacity="0.5">
+      <path id="upperArm" d="m0,0 h 6 v 15 h-6 z" sodipodi:nodetypes="cccc" />
+      <path id="hand" d="M 3,15 C 6,15 8,18 6,20 S 0,20 0,17.5.5,15 3,15 Z" style="fill:#f96" />
+    </g>
+    <g inkscape:label="Sublayer" inkscape:groupmode="layer" id="sublayer">
+      <line id="belt" x1="10" y1="50" x2="40" y2="50" stroke-linecap="round" />
+    </g>
+  </g>
+  <g inkscape:label="Head" inkscape:groupmode="layer" id="layer2" sodipodi:insensitive="true">
+    <circle id="headShape" cx="25" cy="18" r="10" style="fill:#ffcc99;fill-opacity:0.8" />
+    <ellipse id="eye" cx="22" cy="16" rx="2" ry="1.5" fill="url(#eyeGradient)" stroke="none" />
+    <polyline id="mouth" points="21,22 25,24 29,22" style="fill:none;stroke:maroon;stroke-linejoin:round" />
+    <polygon id="hat" points="15,9 35,9 25,0" style="fill:hsl(120, 100%, 25%);stroke:none" />
+    <use xlink:href="#dot" x="28" y="16" id="eye2" />
+    <text id="label" x="50" y="10">Hi</text>
+    <rect id="hidden" x="60" y="60" width="5" height="5" style="display:none;fill:red" />
+    <rect id="clipped" x="70" y="60" width="5" height="5" clip-path="url(#clip1)" />
+  </g>
+  <path id="loose" d="M 80,70 l 10,0 0,5 z" style="fill:#0000ff" />
+</svg>

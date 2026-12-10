@@ -1,0 +1,20 @@
+Third-party software in Character Editor
+========================================
+
+Character Editor itself is released under the MIT licence (LICENSE). The release builds also
+contain the following software, each under its own licence. The full licence texts are in this
+"licenses" folder (packaging/build.py copies them from the installed packages at build time).
+
+Python (CPython)            PSF License Agreement          https://www.python.org/
+Qt 6 (through PySide6)      GNU LGPL v3                    https://www.qt.io/
+PySide6 / Shiboken6         GNU LGPL v3                    https://code.qt.io/cgit/pyside/pyside-setup.git/
+lxml (and libxml2, libxslt) BSD-3-Clause / MIT             https://lxml.de/
+skia-pathops (and Skia)     BSD-3-Clause                   https://github.com/fonttools/skia-pathops
+Pillow                      MIT-CMU (HPND)                 https://python-pillow.github.io/
+
+Qt and PySide6 are used under the GNU Lesser General Public License version 3 (LGPL-3.0.txt, which
+builds on GPL-3.0.txt). They are not modified. Their source code is available from the links
+above (the release uses PySide6 6.12 and the Qt version it ships with). You may replace them with
+a compatible version of your own: the complete source code of Character Editor is available, and
+packaging/build.py rebuilds the application with whichever PySide6 / Qt is installed. On macOS
+the Qt libraries are also separate files inside "Character Editor.app/Contents/Frameworks".

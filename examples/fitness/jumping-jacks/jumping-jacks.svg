@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" version="1.1" width="400" height="480" viewBox="0 0 400 480">
+  <g inkscape:groupmode="layer" id="layer-360b9347" inkscape:label="Layer 1">
+    <ellipse rx="52" ry="8" cx="200" cy="440" id="ellipse-a15fdf91" inkscape:label="shadow" style="fill:#e5e5ea;stroke:none"/>
+    <path d="M 186,262 L 184,350" sodipodi:nodetypes="cc" id="path-b250f80a" inkscape:label="thigh_l" style="fill:none;stroke:#f5c5a3;stroke-width:24;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 184,350 L 183,418" sodipodi:nodetypes="cc" id="path-8a5f9d2b" inkscape:label="shin_l" style="fill:none;stroke:#f5c5a3;stroke-width:24;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 214,262 L 216,350" sodipodi:nodetypes="cc" id="path-bcc18de4" inkscape:label="thigh_r" style="fill:none;stroke:#f5c5a3;stroke-width:24;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 216,350 L 217,418" sodipodi:nodetypes="cc" id="path-e5a65546" inkscape:label="shin_r" style="fill:none;stroke:#f5c5a3;stroke-width:24;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <rect x="166" y="406" width="33" height="27" rx="13.5" ry="13.5" id="rect-c0236ec7" inkscape:label="shoe_l" style="fill:#ffffff;stroke:none"/>
+    <rect x="201" y="406" width="33" height="27" rx="13.5" ry="13.5" id="rect-b391cc2a" inkscape:label="shoe_r" style="fill:#ffffff;stroke:none"/>
+    <rect x="166" y="420" width="33" height="9" rx="4.5" ry="4.5" id="rect-f6c46cba" inkscape:label="toe_l" style="fill:#e5e5ea;stroke:none"/>
+    <rect x="165" y="427" width="35" height="8" rx="4" ry="4" id="rect-0e2c7f9a" inkscape:label="sole_l" style="fill:#30d158;stroke:none"/>
+    <rect x="201" y="420" width="33" height="9" rx="4.5" ry="4.5" id="rect-e6c48bd1" inkscape:label="toe_r" style="fill:#e5e5ea;stroke:none"/>
+    <rect x="200" y="427" width="35" height="8" rx="4" ry="4" id="rect-eeba6540" inkscape:label="sole_r" style="fill:#30d158;stroke:none"/>
+    <path d="M 169,250 L 202,258 L 201,303 Q 184,308 167,302 Z" sodipodi:nodetypes="ccccc" id="path-97ff1ad2" inkscape:label="shorts_leg_l" style="fill:#3a3a3c;stroke:none"/>
+    <path d="M 231,250 L 198,258 L 199,303 Q 216,308 233,302 Z" sodipodi:nodetypes="ccccc" id="path-c95915a0" inkscape:label="shorts_leg_r" style="fill:#3a3a3c;stroke:none"/>
+    <path d="M 171,262 L 170,297" sodipodi:nodetypes="cc" id="path-33fd0304" inkscape:label="stripe_l" style="fill:none;stroke:#30d158;stroke-width:3;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 229,262 L 230,297" sodipodi:nodetypes="cc" id="path-ede56441" inkscape:label="stripe_r" style="fill:none;stroke:#30d158;stroke-width:3;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 172,234 L 228,234 C 230,246 232,256 233,266 L 200,275 L 167,266 C 168,256 170,246 172,234 Z" sodipodi:nodetypes="cccccc" id="path-7ace5df6" inkscape:label="shorts" style="fill:#3a3a3c;stroke:none"/>
+    <rect x="190" y="98" width="20" height="34" rx="10" ry="10" id="rect-3c2beb84" inkscape:label="neck" style="fill:#e3a986;stroke:none"/>
+    <path d="M 184,120 L 216,120 L 234,140 L 232,172 L 168,172 L 166,140 Z" sodipodi:nodetypes="ccccccc" id="path-83f2d772" inkscape:label="chest" style="fill:#f5c5a3;stroke:none"/>
+    <path d="M 177,126 L 187,126 Q 200,146 213,126 L 223,126 C 226,140 231,150 234,162 L 230,232 C 230,241 224,245 216,245 L 184,245 C 176,245 170,241 170,232 L 166,162 C 169,150 174,140 177,126 Z" sodipodi:nodetypes="ccccccccccc" id="path-a064627b" inkscape:label="tank_top" style="fill:#0a84ff;stroke:none"/>
+    <path d="M 223,126 C 226,140 231,150 234,162 L 230,232 C 230,241 224,245 216,245 L 214,245 C 220,240 222,234 222,226 L 224,160 C 222,148 220,138 218,128 Z" sodipodi:nodetypes="ccccccccc" id="path-0625580b" inkscape:label="tank_top_shade" style="fill:#0068d6;stroke:none"/>
+    <ellipse rx="5" ry="7" cx="172" cy="82" id="ellipse-205ab099" inkscape:label="ear_l" style="fill:#e3a986;stroke:none"/>
+    <ellipse rx="5" ry="7" cx="228" cy="82" id="ellipse-c62fbdcb" inkscape:label="ear_r" style="fill:#e3a986;stroke:none"/>
+    <ellipse rx="28" ry="30" cx="200" cy="78" id="ellipse-5cab90fa" inkscape:label="face" style="fill:#f5c5a3;stroke:none"/>
+    <path d="M 172,76 C 170,52 184,45 200,45 C 216,45 230,52 228,76 C 224,64 214,59 200,59 C 186,59 176,64 172,76 Z" sodipodi:nodetypes="ccccc" id="path-71ea5e5b" inkscape:label="hair" style="fill:#2c2c2e;stroke:none"/>
+    <path d="M 171,142 L 163,196" sodipodi:nodetypes="cc" id="path-b1f17dec" inkscape:label="upper_arm_l" style="fill:none;stroke:#f5c5a3;stroke-width:21;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 163,196 L 159,244" sodipodi:nodetypes="cc" id="path-f529fa6f" inkscape:label="forearm_l" style="fill:none;stroke:#f5c5a3;stroke-width:20;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <circle r="12" cx="158" cy="250" id="ellipse-4baf9187" inkscape:label="hand_l" style="fill:#f5c5a3;stroke:none"/>
+    <path d="M 229,142 L 237,196" sodipodi:nodetypes="cc" id="path-88be2244" inkscape:label="upper_arm_r" style="fill:none;stroke:#f5c5a3;stroke-width:21;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <path d="M 237,196 L 241,244" sodipodi:nodetypes="cc" id="path-df8498fb" inkscape:label="forearm_r" style="fill:none;stroke:#f5c5a3;stroke-width:20;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4"/>
+    <circle r="12" cx="242" cy="250" id="ellipse-ee59d8a2" inkscape:label="hand_r" style="fill:#f5c5a3;stroke:none"/>
+  </g>
+</svg>

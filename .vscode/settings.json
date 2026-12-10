@@ -1,0 +1,32 @@
+{
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestArgs": ["tests"],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.terminal.activateEnvironment": true,
+    "code-runner.executorMap": {
+        "python": "uv run python -u"
+    },
+    "code-runner.runInTerminal": false,
+    "python.analysis.exclude": ["reference/**", ".venv/**"],
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports.ruff": "explicit",
+            "source.fixAll.ruff": "explicit"
+        }
+    },
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.pytest_cache": true,
+        "**/.ruff_cache": true
+    },
+    "files.watcherExclude": {
+        "**/reference/**": true,
+        "**/.venv/**": true
+    },
+    "search.exclude": {
+        "**/reference/**": true
+    }
+}
