@@ -1,0 +1,2233 @@
+{
+  "format": "chareditor-project",
+  "format_version": 2,
+  "document": {
+    "type": "document",
+    "id": "document",
+    "name": "",
+    "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "visible": true,
+    "locked": false,
+    "width": 64,
+    "height": 80,
+    "background": null,
+    "grid_spacing": 16.0,
+    "skeletons": [
+      {
+        "id": "skeleton-bcff3c4c",
+        "name": "Footman",
+        "visible": true,
+        "bones": [
+          {
+            "id": "bone-3ed89d21",
+            "name": "root",
+            "parent": null,
+            "length": 10.0,
+            "color": "#007affff",
+            "bind": [
+              33.0,
+              72.0,
+              -90.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-d51ceeea",
+            "name": "body",
+            "parent": "bone-3ed89d21",
+            "length": 23.0,
+            "color": "#007affff",
+            "bind": [
+              17.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-75666fe2",
+            "name": "head",
+            "parent": "bone-d51ceeea",
+            "length": 23.0,
+            "color": "#007affff",
+            "bind": [
+              24.0,
+              0.5,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-8d63c78f",
+            "name": "arm_back",
+            "parent": "bone-d51ceeea",
+            "length": 14.591093173576818,
+            "color": "#007affff",
+            "bind": [
+              19.5,
+              -4.5,
+              -131.6661493384634,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-78fd8dce",
+            "name": "arm_front",
+            "parent": "bone-d51ceeea",
+            "length": 9.047651629014018,
+            "color": "#007affff",
+            "bind": [
+              19.5,
+              3.5,
+              159.96278983080703,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-0c62c8d1",
+            "name": "leg_back",
+            "parent": "bone-3ed89d21",
+            "length": 15.0,
+            "color": "#007affff",
+            "bind": [
+              18.0,
+              -2.5,
+              180.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "id": "bone-b3e029a3",
+            "name": "leg_front",
+            "parent": "bone-3ed89d21",
+            "length": 15.0,
+            "color": "#007affff",
+            "bind": [
+              18.0,
+              3.5,
+              180.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "pose": {},
+        "bindings": [
+          {
+            "node": "rect-a7e7d4fe",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-a408c083",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-ab77e571",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-27eeb7c9",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-662452b8",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-9bb1d4fb",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-37366014",
+            "bone": "bone-8d63c78f",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-d53efdbe",
+            "bone": "bone-0c62c8d1",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-8c704d5f",
+            "bone": "bone-0c62c8d1",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-ea623a3e",
+            "bone": "bone-0c62c8d1",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-e127829d",
+            "bone": "bone-b3e029a3",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-c13d9dfb",
+            "bone": "bone-b3e029a3",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-f1e0a1a0",
+            "bone": "bone-b3e029a3",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-bfaec8f7",
+            "bone": "bone-d51ceeea",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-342eca7a",
+            "bone": "bone-d51ceeea",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-74307639",
+            "bone": "bone-d51ceeea",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-de29b9b2",
+            "bone": "bone-d51ceeea",
+            "kind": "rigid"
+          },
+          {
+            "node": "rect-1c481de7",
+            "bone": "bone-d51ceeea",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-d5ecebdd",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-e1f578aa",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-3608e39e",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-bbabf28f",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-e0bff8d1",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-1de191e2",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-1ddfcebc",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-892d211c",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-64a968e6",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "rect-08e21786",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "rect-fb47b1f6",
+            "bone": "bone-75666fe2",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-731d2a83",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-af087cf1",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-8181d8dd",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          },
+          {
+            "node": "ellipse-fa0912d3",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-f1d6e190",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          },
+          {
+            "node": "path-ca55592e",
+            "bone": "bone-78fd8dce",
+            "kind": "rigid"
+          }
+        ]
+      }
+    ],
+    "animations": [
+      {
+        "id": "animation-0d44dcf6",
+        "name": "walk",
+        "fps": 12,
+        "length": 8,
+        "loop": true,
+        "close_loop": true,
+        "bones": {
+          "bone-b3e029a3": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                -26.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                26.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-0c62c8d1": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                26.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -26.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-8d63c78f": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                -10.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                10.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-78fd8dce": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                8.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -8.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-3ed89d21": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                -2.5,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                -2.5,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-d51ceeea": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                2.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                4.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                2.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                4.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-75666fe2": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                -2.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                2.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ]
+        },
+        "opacity": {},
+        "fill": {},
+        "stroke": {},
+        "visibility": {},
+        "switches": {},
+        "meshes": {}
+      },
+      {
+        "id": "animation-7c030449",
+        "name": "cheer",
+        "fps": 12,
+        "length": 8,
+        "loop": false,
+        "bones": {
+          "bone-3ed89d21": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                2.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                -7.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                -7.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-8d63c78f": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                8.0,
+                0.0,
+                -12.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                8.0,
+                0.0,
+                -12.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-78fd8dce": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -95.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                -95.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-75666fe2": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                6.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -12.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                -12.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-d51ceeea": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 2,
+              "offset": [
+                0.0,
+                0.0,
+                6.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -6.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                -6.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-b3e029a3": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                -14.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                -14.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ],
+          "bone-0c62c8d1": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 4,
+              "offset": [
+                0.0,
+                0.0,
+                14.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 6,
+              "offset": [
+                0.0,
+                0.0,
+                14.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 7,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ]
+        },
+        "opacity": {},
+        "fill": {},
+        "stroke": {},
+        "visibility": {},
+        "switches": {},
+        "meshes": {}
+      }
+    ],
+    "children": [
+      {
+        "type": "layer",
+        "id": "layer-466fb765",
+        "name": "Layer 1",
+        "transform": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "visible": true,
+        "locked": false,
+        "children": [
+          {
+            "type": "ellipse",
+            "id": "ellipse-9aeb18e0",
+            "name": "shadow",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#1b2430ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 0.25,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 35,
+            "cy": 73,
+            "rx": 15,
+            "ry": 4
+          },
+          {
+            "type": "rect",
+            "id": "rect-a7e7d4fe",
+            "name": "spear_shaft",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#b97a42ff",
+              "stroke": "#4d301aff",
+              "stroke_width": 1.5,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "x": 15.5,
+            "y": 12,
+            "width": 3.5,
+            "height": 56,
+            "rx": 1.5,
+            "ry": 0.0
+          },
+          {
+            "type": "path",
+            "id": "path-a408c083",
+            "name": "pennant",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f08a2aff",
+              "stroke": "#6e3608ff",
+              "stroke_width": 1.5,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 15.5,14 Q 10,14.5 4,13 L 8,17.5 L 4.5,22 Q 10,20.5 15.5,21 Z",
+              "node_types": "cccccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-ab77e571",
+            "name": "spear_tip",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#bcc7cfff",
+              "stroke": "#46525cff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 17.25,1.5 Q 22,8 19.6,14 L 14.9,14 Q 12.5,8 17.25,1.5 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-27eeb7c9",
+            "name": "spear_tip_light",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f1f5f8ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 17.2,4 Q 15.2,8.5 16,12.5 L 17.2,12.5 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-662452b8",
+            "name": "sleeve_back_outline",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#6e3608ff",
+              "stroke_width": 9.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 28.5,35.5 L 19.5,44.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-9bb1d4fb",
+            "name": "sleeve_back",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#b85f14ff",
+              "stroke_width": 6.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 28.5,35.5 L 19.5,44.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-37366014",
+            "name": "hand_back",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f0b48aff",
+              "stroke": "#7a4a33ff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 17.6,
+            "cy": 45.2,
+            "rx": 3.3,
+            "ry": 3.3
+          },
+          {
+            "type": "path",
+            "id": "path-d53efdbe",
+            "name": "leg_back_outline",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#40250fff",
+              "stroke_width": 9.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 30.5,54 L 30,64.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-8c704d5f",
+            "name": "leg_back",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#6e4222ff",
+              "stroke_width": 6.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 30.5,54 L 30,64.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-ea623a3e",
+            "name": "boot_back",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#40250fff",
+              "stroke": "#40250fff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 25.8,63.5 L 31.5,63.5 Q 36.8,64.5 36.8,69.3 L 36.8,71.5 L 25.8,71.5 Z",
+              "node_types": "cccccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-e127829d",
+            "name": "leg_front_outline",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#40250fff",
+              "stroke_width": 9.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 36.5,54 L 36,64.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-c13d9dfb",
+            "name": "leg_front",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#9c6338ff",
+              "stroke_width": 6.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 36.5,54 L 36,64.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-f1e0a1a0",
+            "name": "boot_front",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#6e4222ff",
+              "stroke": "#40250fff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 31.8,63.5 L 37.5,63.5 Q 42.8,64.5 42.8,69.3 L 42.8,71.5 L 31.8,71.5 Z",
+              "node_types": "cccccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-bfaec8f7",
+            "name": "tunic",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f08a2aff",
+              "stroke": "#6e3608ff",
+              "stroke_width": 3.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 26,34 Q 33,29 40,34 L 42.5,55 Q 34,58.5 24.5,55 Z",
+              "node_types": "ccccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-342eca7a",
+            "name": "tunic_light",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#ffc07aff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 27.6,36 Q 29.8,33.8 32.2,33.2 L 30.4,52.8 L 26.6,52.6 Z",
+              "node_types": "ccccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-74307639",
+            "name": "tunic_shade",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#b85f14ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 39,35.2 L 41.1,54.2 Q 38.6,55.6 36.4,55.9 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-de29b9b2",
+            "name": "belt",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#9c6338ff",
+              "stroke": "#40250fff",
+              "stroke_width": 1.5,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 25.3,48 Q 34,50.5 42,48 L 42.3,51.5 Q 34,54 25,51.5 Z",
+              "node_types": "ccccc"
+            }
+          },
+          {
+            "type": "rect",
+            "id": "rect-1c481de7",
+            "name": "buckle",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#ffd9b8ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "x": 31.6,
+            "y": 49.4,
+            "width": 4,
+            "height": 3.2,
+            "rx": 0.6,
+            "ry": 0.0
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-d5ecebdd",
+            "name": "head",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f0b48aff",
+              "stroke": "#7a4a33ff",
+              "stroke_width": 3.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 34,
+            "cy": 20,
+            "rx": 11.5,
+            "ry": 11.5
+          },
+          {
+            "type": "path",
+            "id": "path-e1f578aa",
+            "name": "head_shade",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#c88761ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 44.6,23 Q 43.6,31.8 34,31.6 Q 41.6,29.4 44.6,23 Z",
+              "node_types": "ccc"
+            }
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-3608e39e",
+            "name": "cheek",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f59a82ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 38.2,
+            "cy": 27.8,
+            "rx": 2.6,
+            "ry": 1.6
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-bbabf28f",
+            "name": "eye",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#2a2230ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 39.4,
+            "cy": 23.6,
+            "rx": 1.8,
+            "ry": 1.8
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-e0bff8d1",
+            "name": "nose",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f0b48aff",
+              "stroke": "#7a4a33ff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 45.4,
+            "cy": 25.4,
+            "rx": 2.7,
+            "ry": 2.7
+          },
+          {
+            "type": "path",
+            "id": "path-1de191e2",
+            "name": "plume",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f08a2aff",
+              "stroke": "#6e3608ff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 29,6.5 Q 26,0.5 35.5,0.8 Q 33.5,3.6 35.6,6 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-1ddfcebc",
+            "name": "helmet",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#bcc7cfff",
+              "stroke": "#46525cff",
+              "stroke_width": 3.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 21.5,18.5 Q 21,5 34,4.5 Q 47,5 46.5,18.5 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-892d211c",
+            "name": "helmet_light",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f1f5f8ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 25,14 Q 25.8,8.4 31.4,7.2 Q 27.6,10.4 26.8,14.6 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-64a968e6",
+            "name": "helmet_shade",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#84939eff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 46,16.5 Q 45.6,8.8 39.6,6 Q 43.8,10.6 43.8,16.5 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "rect",
+            "id": "rect-08e21786",
+            "name": "helmet_rim",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#bcc7cfff",
+              "stroke": "#46525cff",
+              "stroke_width": 2.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "x": 19.8,
+            "y": 16.6,
+            "width": 28.4,
+            "height": 4,
+            "rx": 2,
+            "ry": 0.0
+          },
+          {
+            "type": "rect",
+            "id": "rect-fb47b1f6",
+            "name": "nose_guard",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#bcc7cfff",
+              "stroke": "#46525cff",
+              "stroke_width": 1.5,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "x": 42.4,
+            "y": 18.4,
+            "width": 2.6,
+            "height": 5.4,
+            "rx": 1,
+            "ry": 0.0
+          },
+          {
+            "type": "path",
+            "id": "path-731d2a83",
+            "name": "sleeve_front_outline",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#6e3608ff",
+              "stroke_width": 9.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 36.5,35.5 L 39.5,43.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-af087cf1",
+            "name": "sleeve_front",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": "#f08a2aff",
+              "stroke_width": 6.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 36.5,35.5 L 39.5,43.5",
+              "node_types": "cc"
+            }
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-8181d8dd",
+            "name": "shield_rim",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#bcc7cfff",
+              "stroke": "#46525cff",
+              "stroke_width": 3.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 39.6,
+            "cy": 44.2,
+            "rx": 10,
+            "ry": 10
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-fa0912d3",
+            "name": "shield",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#f08a2aff",
+              "stroke": "#84939eff",
+              "stroke_width": 1.5,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 39.6,
+            "cy": 44.2,
+            "rx": 7.4,
+            "ry": 7.4
+          },
+          {
+            "type": "path",
+            "id": "path-f1d6e190",
+            "name": "shield_light",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#ffc07aff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 33.6,42.4 Q 34.6,37.8 39.6,37.2 Q 35.9,39.6 35.5,43.6 Z",
+              "node_types": "cccc"
+            }
+          },
+          {
+            "type": "path",
+            "id": "path-ca55592e",
+            "name": "shield_sign",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#ffffffff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "data": {
+              "d": "M 36.71,41.51 L 42.49,41.51 L 42.49,47.29 L 36.71,47.29 Z",
+              "node_types": "ccccc"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -295,6 +295,11 @@ uv run ruff format .            # format
   writes `examples/puzzles/owl/`). Written in a session without PySide6 and previewed with a
   stand-in renderer: run it and check bone offsets (`x` / `y` in the parent's space) and the
   previews before building on it.
+- **Conquest game art** (2026-12-10, step 1 awaiting approval): the user's real-time "send your
+  troops" conquest game in the genre of LandGrabbers (mechanics only; the art is an original "toy
+  diorama" style, never copied). Art direction, palette and asset list: `docs/conquest-game-style.md`
+  (section 10 = what is made). `examples/conquest/`: `palette.py`, `footman.py`, `house.py`,
+  `build_preview.py` (writes `out/`). Next, once approved: forest biome, then the other buildings.
 - **Inkscape gap review** (2026-12-10): add blur + drop shadow (design to approve:
   `docs/blur-shadow-design.md`) and later variable-width strokes; mesh gradients, Trace
   Bitmap and patterns stay out. Details at the end of "Scope" in `docs/decisions.md`.

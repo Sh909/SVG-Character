@@ -1,0 +1,5178 @@
+{
+  "format": "chareditor-project",
+  "format_version": 2,
+  "document": {
+    "type": "document",
+    "id": "document",
+    "name": "",
+    "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "visible": true,
+    "locked": false,
+    "width": 256,
+    "height": 256,
+    "background": null,
+    "grid_spacing": 16.0,
+    "skeletons": [
+      {
+        "id": "skeleton-8a4866c8",
+        "name": "House",
+        "visible": true,
+        "bones": [
+          {
+            "id": "bone-43a4d51b",
+            "name": "root",
+            "parent": null,
+            "length": 88.0,
+            "color": "#007affff",
+            "bind": [
+              128.0,
+              208.0,
+              -90.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "pose": {},
+        "bindings": [
+          {
+            "node": "group-0122ae1a",
+            "bone": "bone-43a4d51b",
+            "kind": "rigid"
+          }
+        ]
+      }
+    ],
+    "animations": [
+      {
+        "id": "animation-2b0125a7",
+        "name": "produce",
+        "fps": 12,
+        "length": 6,
+        "loop": false,
+        "bones": {
+          "bone-43a4d51b": [
+            {
+              "frame": 0,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 1,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                0.93,
+                1.04
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 3,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.05,
+                0.97
+              ],
+              "interp": "clamped"
+            },
+            {
+              "frame": 5,
+              "offset": [
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "interp": "clamped"
+            }
+          ]
+        },
+        "opacity": {},
+        "fill": {},
+        "stroke": {},
+        "visibility": {},
+        "switches": {},
+        "meshes": {}
+      }
+    ],
+    "children": [
+      {
+        "type": "layer",
+        "id": "layer-31299816",
+        "name": "Layer 1",
+        "transform": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "visible": true,
+        "locked": false,
+        "children": [
+          {
+            "type": "ellipse",
+            "id": "ellipse-86d3455a",
+            "name": "plot",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#cdaa74ff",
+              "stroke": "#a3824fff",
+              "stroke_width": 3.0,
+              "opacity": 1.0,
+              "stroke_linecap": "round",
+              "stroke_linejoin": "round",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 128,
+            "cy": 206,
+            "rx": 82,
+            "ry": 36
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-056677fe",
+            "name": "plot_light",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#e8cf9fff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 128,
+            "cy": 200,
+            "rx": 70,
+            "ry": 22
+          },
+          {
+            "type": "ellipse",
+            "id": "ellipse-7c59691e",
+            "name": "shadow",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": "#1b2430ff",
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 0.25,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "cx": 134,
+            "cy": 207,
+            "rx": 62,
+            "ry": 19
+          },
+          {
+            "type": "group",
+            "id": "group-0122ae1a",
+            "name": "levels",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "switch": true,
+            "active": "group-85b83ae4",
+            "mesh": null,
+            "children": [
+              {
+                "type": "group",
+                "id": "group-85b83ae4",
+                "name": "level_1",
+                "transform": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "locked": false,
+                "clip": null,
+                "mask": null,
+                "pivot": null,
+                "switch": false,
+                "active": null,
+                "mesh": null,
+                "children": [
+                  {
+                    "type": "path",
+                    "id": "path-90d0e650",
+                    "name": "roof_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#d9b45aff",
+                      "stroke": "#634a1cff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 76.84,153.6 Q 74,160 81,160 L 175,160 Q 182,160 179.16,153.6 L 160.84,112.4 Q 158,106 151,106 L 105,106 Q 98,106 95.16,112.4 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-5b0d2865",
+                    "name": "roof_1_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f3d98aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 98.5,111.77 Q 99.67,109 102.67,109 L 111.5,109 Q 114.5,109 113.4,111.79 L 99.4,147.21 Q 98.3,150 95.3,150 L 85.44,150 Q 82.44,150 83.61,147.23 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-2542dec5",
+                    "name": "roof_1_straw_0_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 106,115 Q 108,120 106,124",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-50c5c8e9",
+                    "name": "roof_1_straw_0_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 123,115 Q 125,120 123,124",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-2c053fb2",
+                    "name": "roof_1_straw_0_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 140,115 Q 142,120 140,124",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-21b3adac",
+                    "name": "roof_1_straw_1_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 106,128 Q 108,133 106,137",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-8f544158",
+                    "name": "roof_1_straw_1_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 123,128 Q 125,133 123,137",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-afe61225",
+                    "name": "roof_1_straw_1_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 140,128 Q 142,133 140,137",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-b882f693",
+                    "name": "roof_1_straw_1_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#a9843aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 157,128 Q 159,133 157,137",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-1895e9c1",
+                    "name": "roof_1_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a9843aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 75.55,155.46 Q 76,153 78.5,153 L 177.5,153 Q 180,153 180.45,155.46 L 180.55,156.04 Q 181,158.5 178.5,158.5 L 77.5,158.5 Q 75,158.5 75.45,156.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-b16ae233",
+                    "name": "ridge_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 94,
+                    "y": 98,
+                    "width": 68,
+                    "height": 13,
+                    "rx": 4.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-81b4d37e",
+                    "name": "chimney_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#cfc4adff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 142,
+                    "y": 92,
+                    "width": 15,
+                    "height": 26,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-0972ec3c",
+                    "name": "chimney_1_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 152,
+                    "y": 94,
+                    "width": 3.5,
+                    "height": 22,
+                    "rx": 1,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-7c045908",
+                    "name": "chimney_1_cap",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#eee7d8ff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 139,
+                    "y": 87,
+                    "width": 21,
+                    "height": 7,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-095ddfeb",
+                    "name": "flag_1_pole",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 102,
+                    "y": 58,
+                    "width": 4,
+                    "height": 54,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-954caecd",
+                    "name": "flag_1_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 104,
+                    "cy": 57,
+                    "rx": 3.2,
+                    "ry": 3.2
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-21d94f67",
+                    "name": "flag_1_flag",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 106,61 Q 113.5,57 121,61 Q 128.5,65 136,61 L 130,71 L 136,81 Q 128.5,85 121,81 Q 113.5,77 106,81 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-29d554fa",
+                    "name": "flag_1_flag_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 108,64 Q 113.5,61 119,64 L 119,68 L 108,68 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-0c42cd52",
+                    "name": "flag_1_sign",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffffff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 115.76,67.26 L 123.24,67.26 L 123.24,74.74 L 115.76,74.74 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-7f87188c",
+                    "name": "wall_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 90.38,200.02 Q 90,204 94,204 L 162,204 Q 166,204 165.62,200.02 L 161.38,155.98 Q 161,152 157,152 L 99,152 Q 95,152 94.62,155.98 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-d5c0351c",
+                    "name": "wall_1_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#e3ac70ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 92.66,200.01 Q 92.5,201.5 94,201.5 L 100.5,201.5 Q 102,201.5 102.13,200.01 L 105.87,155.99 Q 106,154.5 104.5,154.5 L 99,154.5 Q 97.5,154.5 97.34,155.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-7f58af17",
+                    "name": "wall_1_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 152.9,200 Q 153,201.5 154.5,201.5 L 162,201.5 Q 163.5,201.5 163.34,200.01 L 158.66,155.99 Q 158.5,154.5 157,154.5 L 151.5,154.5 Q 150,154.5 150.1,156 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-673bddeb",
+                    "name": "plank_1_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#87552bff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 112,162 L 112,201",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-59c7d65d",
+                    "name": "plank_1_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#87552bff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 144,162 L 144,201",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-59400907",
+                    "name": "window_1_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 97,
+                    "y": 168,
+                    "width": 14,
+                    "height": 13,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-e2275a86",
+                    "name": "window_1_l_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 99.5,
+                    "y": 170.5,
+                    "width": 3,
+                    "height": 5.8500000000000005,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-46ae360a",
+                    "name": "window_1_l_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 95,
+                    "y": 180,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-e849e082",
+                    "name": "window_1_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 145,
+                    "y": 168,
+                    "width": 14,
+                    "height": 13,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-172e56ce",
+                    "name": "window_1_r_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 147.5,
+                    "y": 170.5,
+                    "width": 3,
+                    "height": 5.8500000000000005,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-7967d753",
+                    "name": "window_1_r_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 143,
+                    "y": 180,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-37507b2c",
+                    "name": "door_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 117,204 L 117,185 C 117,178.92486775186129 121.92486775186127,174 128,174 C 134.07513224813871,174 139,178.92486775186129 139,185 L 139,204 Z",
+                      "node_types": "cccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-0f454b9a",
+                    "name": "door_1_plank",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 128,177 L 128,202",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-6672e95a",
+                    "name": "door_1_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 134,
+                    "cy": 191.4,
+                    "rx": 1.9,
+                    "ry": 1.9
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-2515a799",
+                    "name": "eave_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#d9b45aff",
+                      "stroke": "#634a1cff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 75.5,154 Q 74,160 81,160 L 175,160 Q 182,160 180.5,154 L 180.5,154 Q 179,148 172,148 L 84,148 Q 77,148 75.5,154 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-6975b53d",
+                    "name": "eave_1_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f3d98aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 79.88,150.5 Q 79.25,151 82.25,151 L 102.05,151 Q 105.05,151 102.08,150.56 L 101.27,150.44 Q 98.3,150 95.3,150 L 83.5,150 Q 80.5,150 79.88,150.5 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-aa5e6e7a",
+                    "name": "eave_1_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a9843aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 75.55,155.46 Q 76,153 78.5,153 L 177.5,153 Q 180,153 180.45,155.46 L 180.55,156.04 Q 181,158.5 178.5,158.5 L 77.5,158.5 Q 75,158.5 75.45,156.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "id": "group-e808ac1d",
+                "name": "level_2",
+                "transform": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "locked": false,
+                "clip": null,
+                "mask": null,
+                "pivot": null,
+                "switch": false,
+                "active": null,
+                "mesh": null,
+                "children": [
+                  {
+                    "type": "path",
+                    "id": "path-ad9961be",
+                    "name": "roof_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 74.63,139.51 Q 72,146 79,146 L 177,146 Q 184,146 181.37,139.51 L 160.63,88.49 Q 158,82 151,82 L 105,82 Q 98,82 95.37,88.49 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-aafad7f7",
+                    "name": "roof_2_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 98.7,87.8 Q 99.78,85 102.78,85 L 111.5,85 Q 114.5,85 113.54,87.84 L 98.16,133.16 Q 97.2,136 94.2,136 L 83.06,136 Q 80.06,136 81.14,133.2 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-29df00a2",
+                    "name": "roof_2_tiles_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 98.7,95 C 98.82977726897339,97.41092821309083 101.41275460797975,99.31414637066115 104.555,99.31414637066115 C 107.69724539202026,99.31414637066115 110.28022273102661,97.41092821309083 110.41,95 C 110.5397772689733,97.41092821309088 113.12275460797967,99.31414637066128 116.265,99.31414637066128 C 119.40724539202033,99.31414637066128 121.9902227310267,97.41092821309088 122.12,95 C 122.2497772689733,97.41092821309088 124.83275460797968,99.31414637066128 127.97500000000001,99.31414637066128 C 131.11724539202032,99.31414637066128 133.7002227310267,97.41092821309088 133.83,95 C 133.9597772689733,97.41092821309088 136.54275460797967,99.31414637066128 139.685,99.31414637066128 C 142.82724539202033,99.31414637066128 145.41022273102672,97.41092821309088 145.54000000000002,95 C 145.66977726897332,97.41092821309088 148.2527546079797,99.31414637066128 151.39500000000004,99.31414637066128 C 154.53724539202037,99.31414637066128 157.12022273102673,97.41092821309088 157.25000000000003,95",
+                      "node_types": "ccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-03bf29a3",
+                    "name": "roof_2_tiles_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 93.4,108 C 93.40000007167477,110.48528133464349 95.97883989165634,112.49999989861044 99.16,112.49999989861044 C 102.34116010834366,112.49999989861044 104.91999992832524,110.48528133464349 104.92,108 C 104.92000007167476,110.48528133464349 107.49883989165635,112.49999989861044 110.68,112.49999989861044 C 113.86116010834367,112.49999989861044 116.43999992832524,110.48528133464349 116.44,108 C 116.44000007167476,110.48528133464349 119.01883989165633,112.49999989861044 122.19999999999999,112.49999989861044 C 125.38116010834365,112.49999989861044 127.95999992832523,110.48528133464349 127.96,108 C 127.96000007167476,110.48528133464349 130.53883989165635,112.49999989861044 133.72,112.49999989861044 C 136.90116010834365,112.49999989861044 139.47999992832524,110.48528133464349 139.48,108 C 139.48000004138143,110.48528135137833 142.05883987023574,112.4999999414627 145.24,112.4999999414627 C 148.42116012976427,112.4999999414627 150.99999995861856,110.48528135137833 151,108 C 151.00000004138144,110.48528135137833 153.57883987023573,112.4999999414627 156.76,112.4999999414627 C 159.94116012976426,112.4999999414627 162.51999995861857,110.48528135137833 162.52,108",
+                      "node_types": "ccccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-179293c4",
+                    "name": "roof_2_tiles_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 88.2,121 C 88.20000009253172,123.48528132249268 90.7474998388926,125.49999986749636 93.89,125.49999986749636 C 97.03250016110741,125.49999986749636 99.57999990746828,123.48528132249268 99.58,121 C 99.58000009253172,123.48528132249268 102.12749983889259,125.49999986749636 105.27,125.49999986749636 C 108.4125001611074,125.49999986749636 110.95999990746827,123.48528132249268 110.96,121 C 110.96000009253171,123.48528132249268 113.50749983889258,125.49999986749636 116.64999999999999,125.49999986749636 C 119.7925001611074,125.49999986749636 122.33999990746827,123.48528132249268 122.33999999999999,121 C 122.34000004138143,123.4852813510971 124.88749980272388,125.49999994074257 128.03,125.49999994074257 C 131.17250019727612,125.49999994074257 133.71999995861856,123.4852813510971 133.72,121 C 133.7200000925317,123.48528132249268 136.26749983889258,125.49999986749636 139.41,125.49999986749636 C 142.55250016110742,125.49999986749636 145.0999999074683,123.48528132249268 145.1,121 C 145.1000000925317,123.48528132249268 147.64749983889257,125.49999986749636 150.79,125.49999986749636 C 153.9325001611074,125.49999986749636 156.47999990746828,123.48528132249268 156.48,121 C 156.4800000925317,123.48528132249268 159.02749983889257,125.49999986749636 162.17,125.49999986749636 C 165.3125001611074,125.49999986749636 167.85999990746828,123.48528132249268 167.85999999999999,121",
+                      "node_types": "ccccccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-e737a16b",
+                    "name": "roof_2_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b85f14ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 73.55,141.46 Q 74,139 76.5,139 L 179.5,139 Q 182,139 182.45,141.46 L 182.55,142.04 Q 183,144.5 180.5,144.5 L 75.5,144.5 Q 73,144.5 73.45,142.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-3f6d73e7",
+                    "name": "chimney_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#cfc4adff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 146,
+                    "y": 62,
+                    "width": 15,
+                    "height": 34,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-69ab93d9",
+                    "name": "chimney_2_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 156,
+                    "y": 64,
+                    "width": 3.5,
+                    "height": 30,
+                    "rx": 1,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-dd4a2764",
+                    "name": "chimney_2_cap",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#eee7d8ff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 143,
+                    "y": 57,
+                    "width": 21,
+                    "height": 7,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-e7478fb1",
+                    "name": "flag_2_pole",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 106,
+                    "y": 28,
+                    "width": 4,
+                    "height": 60,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-bf71b370",
+                    "name": "flag_2_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 108,
+                    "cy": 27,
+                    "rx": 3.2,
+                    "ry": 3.2
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-4f8c094e",
+                    "name": "flag_2_flag",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 110,31 Q 119,27 128,31 Q 137,35 146,31 L 140,43 L 146,55 Q 137,59 128,55 Q 119,51 110,55 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-43cb1524",
+                    "name": "flag_2_flag_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 112,34 Q 119,31 126,34 L 126,39.4 L 112,39.4 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-11b51c27",
+                    "name": "flag_2_sign",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffffff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 121.712,38.512 L 130.688,38.512 L 130.688,47.488 L 121.712,47.488 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-ae365868",
+                    "name": "upper_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f6eeddff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 92.3,172.01 Q 92,176 96,176 L 160,176 Q 164,176 163.7,172.01 L 161.3,139.99 Q 161,136 157,136 L 99,136 Q 95,136 94.7,139.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-5ee86aac",
+                    "name": "upper_2_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#e3ac70ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 94.63,172.01 Q 94.5,173.5 96,173.5 L 102.5,173.5 Q 104,173.5 104.09,172 L 105.91,140 Q 106,138.5 104.5,138.5 L 99,138.5 Q 97.5,138.5 97.37,139.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-cb134acb",
+                    "name": "upper_2_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 150.96,172 Q 151,173.5 152.5,173.5 L 160,173.5 Q 161.5,173.5 161.37,172.01 L 158.63,139.99 Q 158.5,138.5 157,138.5 L 151.5,138.5 Q 150,138.5 150.04,140 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-92604439",
+                    "name": "beam_2_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b97a42ff",
+                      "stroke_width": 4.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 95,140 L 128,174",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-5034569c",
+                    "name": "beam_2_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b97a42ff",
+                      "stroke_width": 4.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 128,140 L 161,174",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-7f4f090d",
+                    "name": "window_2_l_shutter_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 93,
+                    "y": 150,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-0c403e2c",
+                    "name": "window_2_l_shutter_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 115,
+                    "y": 150,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-6aae8c3d",
+                    "name": "window_2_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 100,
+                    "y": 151,
+                    "width": 15,
+                    "height": 14,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f0a329e5",
+                    "name": "window_2_l_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 102.5,
+                    "y": 153.5,
+                    "width": 3,
+                    "height": 6.3,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-5e6ca275",
+                    "name": "window_2_l_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 98,
+                    "y": 164,
+                    "width": 19,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f638e310",
+                    "name": "window_2_r_shutter_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 134,
+                    "y": 150,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-b69be0e4",
+                    "name": "window_2_r_shutter_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 156,
+                    "y": 150,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-8694ef62",
+                    "name": "window_2_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 141,
+                    "y": 151,
+                    "width": 15,
+                    "height": 14,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-297a7cb0",
+                    "name": "window_2_r_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 143.5,
+                    "y": 153.5,
+                    "width": 3,
+                    "height": 6.3,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f7993093",
+                    "name": "window_2_r_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 139,
+                    "y": 164,
+                    "width": 19,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-afac4405",
+                    "name": "beam_2_top",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 92,
+                    "y": 134,
+                    "width": 72,
+                    "height": 6,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-1516ce1a",
+                    "name": "base_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#cfc4adff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 88.28,200.01 Q 88,204 92,204 L 164,204 Q 168,204 167.72,200.01 L 166.28,179.99 Q 166,176 162,176 L 94,176 Q 90,176 89.72,179.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-7e512b60",
+                    "name": "base_2_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#eee7d8ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 90.63,200.01 Q 90.5,201.5 92,201.5 L 98.5,201.5 Q 100,201.5 100.07,200 L 100.93,180 Q 101,178.5 99.5,178.5 L 94,178.5 Q 92.5,178.5 92.37,179.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-80bc4e49",
+                    "name": "base_2_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 155,200 Q 155,201.5 156.5,201.5 L 164,201.5 Q 165.5,201.5 165.37,200.01 L 163.63,179.99 Q 163.5,178.5 162,178.5 L 156.5,178.5 Q 155,178.5 155,180 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-ab2ea285",
+                    "name": "stone_2_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 94,
+                    "y": 182,
+                    "width": 12,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f427780a",
+                    "name": "stone_2_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 150,
+                    "y": 186,
+                    "width": 10,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-4d2f22ea",
+                    "name": "stone_2_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 100,
+                    "y": 195,
+                    "width": 9,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-02949d10",
+                    "name": "stone_2_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 146,
+                    "y": 196,
+                    "width": 13,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-a0af237f",
+                    "name": "beam_2_mid",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 89,
+                    "y": 172,
+                    "width": 78,
+                    "height": 7,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-144039cf",
+                    "name": "door_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 116,204 L 116,190 C 116,183.37258300203047 121.37258300203048,178 128,178 C 134.62741699796953,178 140,183.37258300203047 140,190 L 140,204 Z",
+                      "node_types": "cccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-565a6f97",
+                    "name": "door_2_plank",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 128,181 L 128,202",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-40dba153",
+                    "name": "door_2_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 135,
+                    "cy": 193.08,
+                    "rx": 1.9,
+                    "ry": 1.9
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-0f5214e1",
+                    "name": "eave_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 73,141.5 Q 72,146 79,146 L 177,146 Q 184,146 183,141.5 L 183,141.5 Q 182,137 175,137 L 81,137 Q 74,137 73,141.5 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-c2cb6d98",
+                    "name": "eave_2_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 77.28,138 Q 76.33,140 79.33,140 L 100.7,140 Q 103.7,140 101.15,138.43 L 99.75,137.57 Q 97.2,136 94.2,136 L 81.22,136 Q 78.22,136 77.28,138 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-7ead8204",
+                    "name": "eave_2_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b85f14ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 73.55,141.46 Q 74,139 76.5,139 L 179.5,139 Q 182,139 182.45,141.46 L 182.55,142.04 Q 183,144.5 180.5,144.5 L 75.5,144.5 Q 73,144.5 73.45,142.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "id": "group-ef144002",
+                "name": "level_3",
+                "transform": [
+                  1.0,
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "visible": true,
+                "locked": false,
+                "clip": null,
+                "mask": null,
+                "pivot": null,
+                "switch": false,
+                "active": null,
+                "mesh": null,
+                "children": [
+                  {
+                    "type": "path",
+                    "id": "path-14d70771",
+                    "name": "roof_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 70.67,129.53 Q 68,136 75,136 L 181,136 Q 188,136 185.33,129.53 L 162.67,74.47 Q 160,68 153,68 L 103,68 Q 96,68 93.33,74.47 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-26c87f3f",
+                    "name": "roof_3_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 96.67,73.79 Q 97.76,71 100.76,71 L 110.6,71 Q 113.6,71 112.64,73.84 L 95.96,123.16 Q 95,126 92,126 L 79.12,126 Q 76.12,126 77.22,123.21 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-f9913a4c",
+                    "name": "roof_3_tiles_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 96.6,81 C 96.60000011704439,83.48528131483937 99.4071747013238,85.49999984789883 102.86999999999999,85.49999984789883 C 106.33282529867618,85.49999984789883 109.13999988295559,83.48528131483937 109.13999999999999,81 C 109.14000011704438,83.48528131483937 111.94717470132379,85.49999984789883 115.40999999999998,85.49999984789883 C 118.87282529867618,85.49999984789883 121.67999988295558,83.48528131483937 121.67999999999998,81 C 121.68000011704437,83.48528131483937 124.48717470132378,85.49999984789883 127.94999999999997,85.49999984789883 C 131.41282529867615,85.49999984789883 134.2199998829556,83.48528131483937 134.21999999999997,81 C 134.22000011704435,83.48528131483937 137.02717470132376,85.49999984789883 140.48999999999995,85.49999984789883 C 143.95282529867615,85.49999984789883 146.75999988295558,83.48528131483937 146.75999999999996,81 C 146.76000011704434,83.48528131483937 149.56717470132378,85.49999984789883 153.02999999999997,85.49999984789883 C 156.49282529867617,85.49999984789883 159.29999988295558,83.48528131483937 159.29999999999995,81",
+                      "node_types": "ccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-9e175b0a",
+                    "name": "roof_3_tiles_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 91.3,94 C 91.30000010136341,96.48528132153653 94.04001740271029,98.49999986504801 97.41999999999999,98.49999986504801 C 100.79998259728968,98.49999986504801 103.53999989863658,96.48528132153653 103.53999999999999,94 C 103.5400001013634,96.48528132153653 106.2800174027103,98.49999986504801 109.66,98.49999986504801 C 113.0399825972897,98.49999986504801 115.77999989863658,96.48528132153653 115.77999999999999,94 C 115.7800001013634,96.48528132153653 118.52001740271028,98.49999986504801 121.89999999999998,98.49999986504801 C 125.27998259728967,98.49999986504801 128.01999989863657,96.48528132153653 128.01999999999998,94 C 128.01999999999998,96.48528137423857 130.76001733103553,98.5 134.14,98.5 C 137.51998266896445,98.5 140.26,96.48528137423857 140.26,94 C 140.26,96.48528137423857 143.00001733103554,98.5 146.38,98.5 C 149.75998266896445,98.5 152.5,96.48528137423857 152.5,94 C 152.5,96.48528137423857 155.24001733103555,98.5 158.62,98.5 C 161.99998266896446,98.5 164.74,96.48528137423857 164.74,94",
+                      "node_types": "ccccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-b2fc251d",
+                    "name": "roof_3_tiles_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 85.9,107 C 85.90000008276289,109.48528133041995 88.59076871203912,111.49999988779541 91.91,111.49999988779541 C 95.22923128796087,111.49999988779541 97.91999991723712,109.48528133041995 97.92,107 C 97.92000008276288,109.48528133041995 100.61076871203913,111.49999988779541 103.93,111.49999988779541 C 107.24923128796088,111.49999988779541 109.93999991723712,109.48528133041995 109.94,107 C 109.94000008276288,109.48528133041995 112.63076871203911,111.49999988779541 115.94999999999999,111.49999988779541 C 119.26923128796086,111.49999988779541 121.95999991723711,109.48528133041995 121.96,107 C 121.96000008276287,109.48528133041995 124.65076871203912,111.49999988779541 127.97,111.49999988779541 C 131.28923128796086,111.49999988779541 133.9799999172371,109.48528133041995 133.98,107 C 133.98,109.48528137423857 136.67076865351694,111.5 139.99,111.5 C 143.30923134648307,111.5 146,109.48528137423857 146,107 C 146,109.48528137423857 148.69076865351693,111.5 152.01,111.5 C 155.32923134648306,111.5 158.02,109.48528137423857 158.02,107 C 158.02,109.48528137423857 160.71076865351696,111.5 164.03000000000003,111.5 C 167.3492313464831,111.5 170.04000000000002,109.48528137423857 170.04000000000002,107",
+                      "node_types": "ccccccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-b9a7f31e",
+                    "name": "roof_3_tiles_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b85f14ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 80.6,120 C 80.73057347791767,122.41137839662314 83.34465756476651,124.3152461055388 86.52499999999999,124.3152461055388 C 89.70534243523348,124.3152461055388 92.31942652208231,122.41137839662314 92.44999999999999,120 C 92.58057347791767,122.41137839662314 95.1946575647665,124.3152461055388 98.37499999999999,124.3152461055388 C 101.55534243523347,124.3152461055388 104.1694265220823,122.41137839662314 104.29999999999998,120 C 104.43057347791766,122.41137839662314 107.0446575647665,124.3152461055388 110.22499999999998,124.3152461055388 C 113.40534243523346,124.3152461055388 116.0194265220823,122.41137839662314 116.14999999999998,120 C 116.28057347791766,122.41137839662314 118.89465756476649,124.3152461055388 122.07499999999997,124.3152461055388 C 125.25534243523346,124.3152461055388 127.86942652208229,122.41137839662314 127.99999999999997,120 C 128.13057347791766,122.41137839662314 130.74465756476647,124.3152461055388 133.92499999999995,124.3152461055388 C 137.10534243523344,124.3152461055388 139.71942652208227,122.41137839662314 139.84999999999997,120 C 139.98057347791766,122.41137839662314 142.5946575647665,124.3152461055388 145.77499999999998,124.3152461055388 C 148.95534243523346,124.3152461055388 151.56942652208227,122.41137839662314 151.69999999999996,120 C 151.83057347791765,122.41137839662314 154.44465756476646,124.3152461055388 157.62499999999994,124.3152461055388 C 160.80534243523343,124.3152461055388 163.41942652208226,122.41137839662314 163.54999999999995,120 C 163.68057347791765,122.41137839662314 166.29465756476648,124.3152461055388 169.47499999999997,124.3152461055388 C 172.65534243523345,124.3152461055388 175.26942652208226,122.41137839662314 175.39999999999995,120",
+                      "node_types": "ccccccccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-dec44ddb",
+                    "name": "roof_3_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b85f14ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 69.55,131.46 Q 70,129 72.5,129 L 183.5,129 Q 186,129 186.45,131.46 L 186.55,132.04 Q 187,134.5 184.5,134.5 L 71.5,134.5 Q 69,134.5 69.45,132.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-9237d5c4",
+                    "name": "chimney_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#cfc4adff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 154,
+                    "y": 48,
+                    "width": 15,
+                    "height": 38,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-1fbf51c4",
+                    "name": "chimney_3_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 164,
+                    "y": 50,
+                    "width": 3.5,
+                    "height": 34,
+                    "rx": 1,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-a9b1707e",
+                    "name": "chimney_3_cap",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#eee7d8ff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 151,
+                    "y": 43,
+                    "width": 21,
+                    "height": 7,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-b77cc909",
+                    "name": "flag_3_pole",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 126,
+                    "y": 6,
+                    "width": 4,
+                    "height": 60,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-3c9731e0",
+                    "name": "flag_3_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 1.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 128,
+                    "cy": 5,
+                    "rx": 3.2,
+                    "ry": 3.2
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-dc240e8d",
+                    "name": "flag_3_flag",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 130,9 Q 141,5 152,9 Q 163,13 174,9 L 168,24 L 174,39 Q 163,43 152,39 Q 141,35 130,39 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-0d49c7f7",
+                    "name": "flag_3_flag_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 132,12 Q 141,9 150,12 L 150,19.5 L 132,19.5 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-07581b7b",
+                    "name": "flag_3_sign",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffffff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 144.19,18.39 L 155.41,18.39 L 155.41,29.61 L 144.19,29.61 Z",
+                      "node_types": "ccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-de6b15ca",
+                    "name": "dormer_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 114,113 Q 114,116 117,116 L 139,116 Q 142,116 142,113 L 142,101 Q 142,98 139.72,96.05 L 130.28,87.95 Q 128,86 125.72,87.95 L 116.28,96.05 Q 114,98 114,101 Z",
+                      "node_types": "ccccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-5cdf339e",
+                    "name": "dormer_window_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 121,
+                    "y": 100,
+                    "width": 14,
+                    "height": 13,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-3ba5dbdb",
+                    "name": "dormer_window_3_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 123.5,
+                    "y": 102.5,
+                    "width": 3,
+                    "height": 5.8500000000000005,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-a3ee5ad8",
+                    "name": "dormer_window_3_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 119,
+                    "y": 112,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-e6317cdf",
+                    "name": "upper_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f6eeddff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 89.3,164.01 Q 89,168 93,168 L 163,168 Q 167,168 166.7,164.01 L 164.3,131.99 Q 164,128 160,128 L 96,128 Q 92,128 91.7,131.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-676dc5d8",
+                    "name": "upper_3_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#e3ac70ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 91.63,164.01 Q 91.5,165.5 93,165.5 L 99.5,165.5 Q 101,165.5 101.09,164 L 102.91,132 Q 103,130.5 101.5,130.5 L 96,130.5 Q 94.5,130.5 94.37,131.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-769e67a3",
+                    "name": "upper_3_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 153.96,164 Q 154,165.5 155.5,165.5 L 163,165.5 Q 164.5,165.5 164.37,164.01 L 161.63,131.99 Q 161.5,130.5 160,130.5 L 154.5,130.5 Q 153,130.5 153.04,132 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-2f679758",
+                    "name": "post_3_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b97a42ff",
+                      "stroke_width": 4.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 110,136 L 110,166",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-0e47f719",
+                    "name": "post_3_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#b97a42ff",
+                      "stroke_width": 4.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 146,136 L 146,166",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-6d818211",
+                    "name": "window_3_up_0_shutter_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 88.0,
+                    "y": 140,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-12e55b46",
+                    "name": "window_3_up_0_shutter_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 109.0,
+                    "y": 140,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-4ce7eb9e",
+                    "name": "window_3_up_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 95.0,
+                    "y": 141,
+                    "width": 14,
+                    "height": 14,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-90995e0a",
+                    "name": "window_3_up_0_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 97.5,
+                    "y": 143.5,
+                    "width": 3,
+                    "height": 6.3,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-bfe60857",
+                    "name": "window_3_up_0_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 93.0,
+                    "y": 154,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-cbb7867a",
+                    "name": "window_3_up_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 121.0,
+                    "y": 141,
+                    "width": 14,
+                    "height": 14,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-12b157ba",
+                    "name": "window_3_up_1_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 123.5,
+                    "y": 143.5,
+                    "width": 3,
+                    "height": 6.3,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f5a40ff9",
+                    "name": "window_3_up_1_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 119.0,
+                    "y": 154,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-61790c2d",
+                    "name": "window_3_up_2_shutter_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 140.0,
+                    "y": 140,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-e636b3e2",
+                    "name": "window_3_up_2_shutter_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 161.0,
+                    "y": 140,
+                    "width": 7,
+                    "height": 16,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-297b239b",
+                    "name": "window_3_up_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 147.0,
+                    "y": 141,
+                    "width": 14,
+                    "height": 14,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-ab988ec9",
+                    "name": "window_3_up_2_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 149.5,
+                    "y": 143.5,
+                    "width": 3,
+                    "height": 6.3,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-ba016bd3",
+                    "name": "window_3_up_2_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 145.0,
+                    "y": 154,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-99a6a6dd",
+                    "name": "beam_3_top",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 90,
+                    "y": 126,
+                    "width": 76,
+                    "height": 6,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-a209b621",
+                    "name": "base_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#cfc4adff",
+                      "stroke": "#5f5646ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 84.22,200.01 Q 84,204 88,204 L 168,204 Q 172,204 171.78,200.01 L 170.22,171.99 Q 170,168 166,168 L 90,168 Q 86,168 85.78,171.99 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-04c312e3",
+                    "name": "base_3_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#eee7d8ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 86.6,200 Q 86.5,201.5 88,201.5 L 94.5,201.5 Q 96,201.5 96.05,200 L 96.95,172 Q 97,170.5 95.5,170.5 L 90,170.5 Q 88.5,170.5 88.4,172 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-b11a889d",
+                    "name": "base_3_shade",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 159,200 Q 159,201.5 160.5,201.5 L 168,201.5 Q 169.5,201.5 169.4,200 L 167.6,172 Q 167.5,170.5 166,170.5 L 160.5,170.5 Q 159,170.5 159,172 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-f1a47ecb",
+                    "name": "stone_3_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 90,
+                    "y": 186,
+                    "width": 12,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-294b9cb7",
+                    "name": "stone_3_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 156,
+                    "y": 180,
+                    "width": 11,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-9ac7dfe9",
+                    "name": "stone_3_2",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 96,
+                    "y": 196,
+                    "width": 9,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-a9abe2fb",
+                    "name": "stone_3_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#a1957dff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 150,
+                    "y": 195,
+                    "width": 13,
+                    "height": 6,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-ab435446",
+                    "name": "window_3_l",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 100,
+                    "y": 176,
+                    "width": 14,
+                    "height": 13,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-901535cf",
+                    "name": "window_3_l_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 102.5,
+                    "y": 178.5,
+                    "width": 3,
+                    "height": 5.8500000000000005,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-3834df6f",
+                    "name": "window_3_l_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 98,
+                    "y": 188,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-b9c2d313",
+                    "name": "window_3_r",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#3a3040ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.5,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 142,
+                    "y": 176,
+                    "width": 14,
+                    "height": 13,
+                    "rx": 3,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-8f4986f8",
+                    "name": "window_3_r_glint",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffffff40",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 144.5,
+                    "y": 178.5,
+                    "width": 3,
+                    "height": 5.8500000000000005,
+                    "rx": 1.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-bc5ba065",
+                    "name": "window_3_r_sill",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b97a42ff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 140,
+                    "y": 188,
+                    "width": 18,
+                    "height": 4,
+                    "rx": 2,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-02f64868",
+                    "name": "door_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#87552bff",
+                      "stroke": "#4d301aff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 115,204 L 115,187 C 115,179.82029825219968 120.82029825219969,174 128,174 C 135.17970174780032,174 141,179.82029825219968 141,187 L 141,204 Z",
+                      "node_types": "cccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-98329d79",
+                    "name": "door_3_plank",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": null,
+                      "stroke": "#4d301aff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 128,177 L 128,202",
+                      "node_types": "cc"
+                    }
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-b0356d82",
+                    "name": "door_3_knob",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 136,
+                    "cy": 191.4,
+                    "rx": 1.9,
+                    "ry": 1.9
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-2f4e7341",
+                    "name": "trim_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 84,
+                    "y": 164,
+                    "width": 88,
+                    "height": 7,
+                    "rx": 3.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-20214753",
+                    "name": "eave_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f08a2aff",
+                      "stroke": "#6e3608ff",
+                      "stroke_width": 3.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 69,131.5 Q 68,136 75,136 L 181,136 Q 188,136 187,131.5 L 187,131.5 Q 186,127 179,127 L 77,127 Q 70,127 69,131.5 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-d6f98d75",
+                    "name": "eave_3_light",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffc07aff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 73.28,128 Q 72.33,130 75.33,130 L 98.9,130 Q 101.9,130 99.3,128.5 L 97.6,127.5 Q 95,126 92,126 L 77.22,126 Q 74.22,126 73.28,128 Z",
+                      "node_types": "cccccccc"
+                    }
+                  },
+                  {
+                    "type": "path",
+                    "id": "path-51208f09",
+                    "name": "eave_3_eave",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#b85f14ff",
+                      "stroke": null,
+                      "stroke_width": 1.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "butt",
+                      "stroke_linejoin": "miter",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "data": {
+                      "d": "M 69.55,131.46 Q 70,129 72.5,129 L 183.5,129 Q 186,129 186.45,131.46 L 186.55,132.04 Q 187,134.5 184.5,134.5 L 71.5,134.5 Q 69,134.5 69.45,132.04 Z",
+                      "node_types": "ccccccccc"
+                    }
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-94f1bed8",
+                    "name": "ridge_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 92,
+                    "y": 62,
+                    "width": 72,
+                    "height": 9,
+                    "rx": 4.5,
+                    "ry": 0.0
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-40fccd41",
+                    "name": "finial_3_0",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 92.0,
+                    "cy": 62,
+                    "rx": 4,
+                    "ry": 4
+                  },
+                  {
+                    "type": "ellipse",
+                    "id": "ellipse-8bc4bd23",
+                    "name": "finial_3_1",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#f4b937ff",
+                      "stroke": "#7a4d08ff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "cx": 164.0,
+                    "cy": 62,
+                    "rx": 4,
+                    "ry": 4
+                  },
+                  {
+                    "type": "rect",
+                    "id": "rect-562741dc",
+                    "name": "lantern_3",
+                    "transform": [
+                      1.0,
+                      0.0,
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "visible": true,
+                    "locked": false,
+                    "style": {
+                      "fill": "#ffd45aff",
+                      "stroke": "#46525cff",
+                      "stroke_width": 2.0,
+                      "opacity": 1.0,
+                      "stroke_linecap": "round",
+                      "stroke_linejoin": "round",
+                      "stroke_miterlimit": 4.0,
+                      "fill_rule": "nonzero"
+                    },
+                    "clip": null,
+                    "mask": null,
+                    "pivot": null,
+                    "mesh": null,
+                    "x": 145,
+                    "y": 182,
+                    "width": 7,
+                    "height": 10,
+                    "rx": 2,
+                    "ry": 0.0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "rect",
+            "id": "rect-d947bb5c",
+            "name": "fx_anchor",
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "visible": true,
+            "locked": false,
+            "style": {
+              "fill": null,
+              "stroke": null,
+              "stroke_width": 1.0,
+              "opacity": 1.0,
+              "stroke_linecap": "butt",
+              "stroke_linejoin": "miter",
+              "stroke_miterlimit": 4.0,
+              "fill_rule": "nonzero"
+            },
+            "clip": null,
+            "mask": null,
+            "pivot": null,
+            "mesh": null,
+            "x": 126,
+            "y": 2,
+            "width": 4,
+            "height": 4,
+            "rx": 0.0,
+            "ry": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}
