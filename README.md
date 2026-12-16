@@ -1,16 +1,52 @@
-# Character Editor
+<p align="center">
+  <img src="src/chareditor/ui/resources/app-icon.svg" alt="SVG Character icon" width="112" height="112">
+</p>
 
-Desktop editor for creating SVG assets for video games (characters, props, UI
-elements) and animating them with 2D bones. Built with Python and PySide6
-(Qt 6). It is not a general-purpose vector editor: it only includes what game
-asset creation and bone animation need.
+<h1 align="center">SVG Character</h1>
 
-Shapes, Bézier paths, booleans, gradients, text, layers, clip and mask; bones with rigid and
-smooth bindings, mesh deformation; keyframed animation with generated motion; export to GIF, APNG,
-WebP, PNG and SVG frames and sprite sheets for Godot and Unity; an MCP server and a command line
-for AI and build pipelines.
+<p align="center">
+  <b>Create SVG game art and animate it with 2D bones.</b><br>
+  Characters, props and UI elements → GIF, APNG, WebP, PNG/SVG frames and sprite sheets for Godot and Unity.
+</p>
+
+<p align="center">
+  <a href="https://angel909sh.itch.io/svg-character"><img alt="Download on itch.io" src="https://img.shields.io/badge/download-itch.io-fa5c5c?logo=itchdotio&logoColor=white"></a>
+  <a href="https://sh909.github.io/svg-character/"><img alt="Website" src="https://img.shields.io/badge/website-sh909.github.io-7d16b3"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-3776ab?logo=python&logoColor=white">
+  <img alt="Windows, Linux, macOS" src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-555">
+  <img alt="16 languages" src="https://img.shields.io/badge/languages-16-2ea44f">
+</p>
+
+<p align="center">
+  <img src="examples/fitness/jumping-jacks/jumping-jacks_jumping_jacks.gif" alt="A character doing jumping jacks, rigged with bones and exported as a GIF" height="300">
+  &nbsp;&nbsp;
+  <img src="examples/fitness/jumping-jacks-memoji/jumping-jacks-memoji_jumping_jacks.gif" alt="A memoji-style character doing jumping jacks, exported as a GIF" height="300">
+</p>
+<p align="center"><sub>Both animations were drawn, rigged and exported with SVG Character (<code>examples/fitness</code>).</sub></p>
+
+SVG Character (the app is also called *Character Editor*, package `chareditor`) is a desktop editor
+for creating SVG assets for video games and animating them with 2D bones. Built with Python and
+PySide6 (Qt 6). It is not a general-purpose vector editor: it only includes what game asset
+creation and bone animation need.
+
+## Features
+
+- **Draw:** shapes, Bézier paths, boolean operations, gradients, text, layers, clip and mask.
+- **Rig:** 2D bones with rigid and smooth (weighted) bindings, mesh deformation.
+- **Animate:** keyframes, timeline and generated motion.
+- **Export:** GIF, APNG, WebP, PNG and SVG frames; sprite sheets for Godot, Unity and TexturePacker (JSON).
+- **Automate:** an MCP server lets an AI create, rig, animate and export art; a command line renders projects in build pipelines.
+- **Feels like Inkscape:** same layout and shortcuts, eight themes and sixteen languages, with built-in documentation for every tool.
+
+## Download
+
+Ready-to-run builds for **Windows** and **Linux** are on [itch.io](https://angel909sh.itch.io/svg-character).
+To run it from source on Windows, Linux or macOS, see [Setup and run](#setup-and-run) below.
 
 **How to use it:** Help ▸ Documentation in the app has a page for every tool, panel and menu.
+
+---
 
 The interface follows Inkscape's layout and shortcuts so Inkscape users feel at
 home: menus, commands bar, tool controls bar, tool box, docked dialogs as tabs,

@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Select …
+        3. …
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Help ▸ About, or the file name of the download.
+      placeholder: 0.1.0
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, Linux, macOS, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: How do you run it?
+      options: [itch.io build, From source (uv run chareditor)]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, files or error messages
+      description: Drag files here. A small .chrproj that shows the problem helps a lot.
