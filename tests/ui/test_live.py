@@ -1,6 +1,7 @@
 """The live connection: a client in another process drives a real MainWindow."""
 
 import base64
+import gc
 import json
 import os
 import subprocess
@@ -45,7 +46,13 @@ def live(window):
 
 
 def in_thread(qtbot, work):
-    """Run blocking client code while the Qt main thread keeps serving it."""
+    """Run blocking client code while the Qt main thread keeps serving it.
+
+    Python's cyclic garbage collector runs in whichever thread happens to allocate. If it ran in
+    the helper thread it could destroy Qt objects left over from earlier tests (sockets, windows)
+    away from the thread that owns them: Qt cannot stop their timers from there, and a timer
+    later fires on freed memory (a segfault on Linux). So the collector is off while the helper
+    thread runs, and leftovers are collected here, on the main thread, before and after."""
     box = {}
 
     def run():
@@ -54,9 +61,17 @@ def in_thread(qtbot, work):
         except BaseException as exc:
             box["error"] = exc
 
-    thread = threading.Thread(target=run)
-    thread.start()
-    qtbot.waitUntil(lambda: not thread.is_alive(), timeout=30000)
+    gc.collect()
+    was_enabled = gc.isenabled()
+    gc.disable()
+    try:
+        thread = threading.Thread(target=run)
+        thread.start()
+        qtbot.waitUntil(lambda: not thread.is_alive(), timeout=30000)
+    finally:
+        if was_enabled:
+            gc.enable()
+        gc.collect()
     if "error" in box:
         raise box["error"]
     return box["result"]
