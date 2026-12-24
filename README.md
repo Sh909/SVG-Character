@@ -13,6 +13,7 @@
   <a href="https://angel909sh.itch.io/svg-character"><img alt="Download on itch.io" src="https://img.shields.io/badge/download-itch.io-fa5c5c?logo=itchdotio&logoColor=white"></a>
   <a href="https://sh909.github.io/svg-character/"><img alt="Website" src="https://img.shields.io/badge/website-sh909.github.io-7d16b3"></a>
   <a href="https://github.com/Sh909/SVG-Character/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sh909/SVG-Character"></a>
+  <a href="https://github.com/Sh909/SVG-Character/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/Sh909/SVG-Character/actions/workflows/tests.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue"></a>
   <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-3776ab?logo=python&logoColor=white">
   <img alt="Windows, Linux, macOS" src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-555">
